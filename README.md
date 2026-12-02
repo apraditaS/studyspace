@@ -73,9 +73,22 @@ Currently in the planning and design phase.
 - [ ] External calendar integration
 - [ ] Progressive Web App
 
+
 ## Architecture
 
 StudySpace follows a modern monolithic architecture using Laravel, React, and Inertia.js within a single application.
+
+The application uses session-based authentication, user-based resource ownership, and a relational MySQL database.
+
+## System Documentation
+
+| Document | Description |
+|----------|-------------|
+| [System Requirements](docs/requirements.md) | Functional and non-functional requirements |
+| [System Architecture](docs/architecture.md) | Application architecture and technical design |
+| [Database Design](docs/database-design.md) | ERD, data dictionary, and database relationships |
+| [Project Status](PROJECT_STATUS.md) | Development progress and milestone tracking |
+
 
 ## Installation
 

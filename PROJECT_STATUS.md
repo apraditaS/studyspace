@@ -34,13 +34,23 @@
 - Build Tool: Vite
 - Version Control: Git and GitHub
 - Repository: Single Repository
+- User Role: Student only
+- Authentication: Session-based
+- Course Association: Optional
+- Task Deadline: Optional
+- Course Deletion: SET NULL
+- User Deletion: CASCADE
+- Data Ownership: User-based authorization
+- Overdue Status: Dynamically calculated
+
+
 
 ## Development Roadmap
 
 - [x] Environment and GitHub setup
 - [x] Project planning and requirements
-- [ ] Repository and initial documentation
-- [ ] System architecture and database design
+- [x] Repository and initial documentation
+- [x] System architecture and database design
 - [ ] UI/UX design
 - [ ] Project setup and authentication
 - [ ] Backend development
@@ -49,6 +59,7 @@
 - [ ] Testing and security
 - [ ] Documentation
 - [ ] Deployment and maintenance
+
 
 ## MVP Features
 
@@ -85,9 +96,51 @@ Testing:
 - Application testing not started.
 - GitHub push verification pending.
 
+
+### Milestone - System Architecture and Database Design
+
+Completed:
+
+- Successfully pushed initial documentation to GitHub.
+- Defined functional and non-functional requirements.
+- Designed the application architecture.
+- Defined the database entities and relationships.
+- Defined task management business rules.
+- Defined resource ownership and authorization rules.
+- Created the system documentation.
+
+Files Created:
+
+- docs/requirements.md
+- docs/architecture.md
+- docs/database-design.md
+
+Files Updated:
+
+- README.md
+- PROJECT_STATUS.md
+
+Resolved Issues:
+
+- GitHub HTTPS authentication failure.
+- Successfully authenticated using Git Credential Manager.
+
+Testing:
+
+- Initial GitHub push verified by the developer.
+- Database implementation and application testing not started.
+
+Next:
+
+- Define the visual identity.
+- Design the application layout.
+- Define reusable UI components.
+- Prepare landing page and dashboard designs.
+
+
 ## Next Milestone
 
-System Architecture and Database Design.
+UI/UX Design.
 
 ## Known Issues
 
