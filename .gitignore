@@ -1,0 +1,28 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Build output
+/public/build/
+/public/hot
+
+# Logs
+*.log
+
+# Testing
+.phpunit.result.cache
+/.phpunit.cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE
+/.idea/
+/.vscode/
