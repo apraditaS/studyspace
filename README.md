@@ -1,7 +1,7 @@
 
 # StudySpace
 
-> Organize your studies. Own your progress.
+> Your space. Your pace.
 
 StudySpace is an all-in-one student productivity platform designed to help students organize academic tasks, manage schedules, track study progress, and build productive learning habits.
 
@@ -88,6 +88,8 @@ The application uses session-based authentication, user-based resource ownership
 | [System Architecture](docs/architecture.md) | Application architecture and technical design |
 | [Database Design](docs/database-design.md) | ERD, data dictionary, and database relationships |
 | [Project Status](PROJECT_STATUS.md) | Development progress and milestone tracking |
+| [Design System](docs/design-system.md) | Visual identity, design tokens, and UI components |
+| [UI/UX Design](docs/ui-ux-design.md) | Page layouts and user experience guidelines |
 
 
 ## Installation
