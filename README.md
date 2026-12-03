@@ -16,18 +16,122 @@ Currently in the planning and design phase.
 - Implement secure and maintainable application architecture.
 - Develop a professional portfolio project.
 
+
 ## Technology Stack
 
-| Technology | Purpose |
-|------------|---------|
-| Laravel | Backend framework |
-| React | Frontend library |
-| Inertia.js | Frontend and backend integration |
-| Tailwind CSS | User interface styling |
-| MySQL | Database |
-| Vite | Frontend build tool |
-| Git & GitHub | Version control |
-| Laragon | Local development environment |
+| Technology | Version |
+|---|---|
+| PHP | 8.5.1 |
+| Laravel | 13.45.0 |
+| React | 19.3.1 |
+| Inertia.js | 3.11.0 (React adapter) |
+| TypeScript | 5.x |
+| Tailwind CSS | 4.3.5 |
+| Vite Plus | 1.8.0 |
+| MySQL | 8.0.30 |
+| Authentication | Laravel Fortify |
+| Testing | Pest |
+| Icons | Lucide React |
+| Notifications | Sonner |
+
+## Installation
+
+### Prerequisites
+
+- PHP 8.5
+- Composer
+- Node.js 26
+- npm
+- MySQL 8
+- Git
+- PHP PDO MySQL extension
+- PHP PDO SQLite extension for automated testing
+
+### Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/apraditaS/studyspace.git
+cd studyspace
+```
+
+Install dependencies:
+
+```bash
+composer install
+npm ci
+```
+
+Create the environment configuration in PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Generate the application key:
+
+```bash
+php artisan key:generate
+```
+
+Create a MySQL database named `studyspace` and configure
+the database credentials in the `.env` file.
+
+Run database migrations:
+
+```bash
+php artisan migrate
+```
+
+Build frontend assets:
+
+```bash
+npm run build
+```
+
+Start the Laravel development server:
+
+```bash
+php artisan serve
+```
+
+In a separate terminal, start the frontend development server:
+
+```bash
+npm run dev
+```
+
+Open http://localhost:8000 in your browser.
+
+## Testing
+
+The application uses Pest for automated testing.
+
+The testing environment uses an isolated SQLite in-memory
+database to protect local development data.
+
+Run the test suite:
+
+```bash
+php artisan test
+```
+
+Run TypeScript validation:
+
+```bash
+npm run types:check
+```
+
+Run frontend quality checks:
+
+```bash
+npm run check
+```
+
+Ensure the PHP `pdo_sqlite` extension is enabled
+before running automated tests.
+
 
 ## Planned Features
 

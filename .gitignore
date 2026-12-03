@@ -1,5 +1,4 @@
-
-# Environment variables
+# Environment files
 .env
 .env.*
 !.env.example
@@ -8,21 +7,28 @@
 /vendor/
 /node_modules/
 
-# Build output
+# Frontend build
 /public/build/
 /public/hot
 
-# Logs
-*.log
+# Laravel generated files
+/bootstrap/cache/*.php
+/storage/framework/views/*.php
+/storage/framework/sessions/*
+/storage/framework/cache/data/*
+/storage/logs/*.log
 
-# Testing
-.phpunit.result.cache
+# Local databases
+/database/*.sqlite*
+
+# Laravel Wayfinder generated files
+/resources/js/actions/
+/resources/js/routes/
+/resources/js/wayfinder/
+
+# Testing cache
 /.phpunit.cache/
+/.phpunit.result.cache
 
-# Operating system files
-.DS_Store
-Thumbs.db
-
-# IDE
-/.idea/
-/.vscode/
+# Preserve directory placeholders
+!.gitignore
