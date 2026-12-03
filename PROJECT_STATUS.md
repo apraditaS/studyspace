@@ -222,6 +222,19 @@ Next:
 - Replace the default Laravel branding.
 - Create custom landing and authentication pages.
 
+### December 3, 2026 - Design Tokens and Typography
+
+- Established the StudySpace color palette.
+- Configured semantic design tokens.
+- Defined reusable border radius tokens.
+- Integrated the Manrope variable font.
+- Corrected the nested root CSS declaration.
+- Improved global styling and keyboard accessibility.
+- Passed frontend build, type checking, and quality checks.
+- Verified light theme and typography rendering.
+
+Next: StudySpace logo and favicon implementation.
+
 ## Next Milestone
 
 Project Setup and Authentication.

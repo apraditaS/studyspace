@@ -5,8 +5,9 @@ import { initializeTheme } from '@/hooks/use-appearance';
 import AppLayout from '@/layouts/app-layout';
 import AuthLayout from '@/layouts/auth-layout';
 import SettingsLayout from '@/layouts/settings/layout';
+import '@fontsource-variable/manrope';
 
-const appName = import.meta.env.VITE_APP_NAME || 'Laravel';
+const appName = import.meta.env.VITE_APP_NAME || 'StudySpace';
 
 void createInertiaApp({
     title: (title) => (title ? `${title} - ${appName}` : appName),
@@ -32,8 +33,8 @@ void createInertiaApp({
         );
     },
     progress: {
-        color: '#4B5563',
-    },
+    color: '#294C3B',
+},
 });
 
 // This will set light / dark mode on load...

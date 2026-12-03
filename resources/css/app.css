@@ -7,15 +7,40 @@
 
 @custom-variant dark (&:is(.dark *));
 
-@theme {
+@theme inline {
     --font-sans:
-        'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
-        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
-        'Noto Color Emoji';
+        'Manrope Variable',
+            ui-sans-serif,
+            system-ui,
+            sans-serif,
+            'Apple Color Emoji',
+            'Segoe UI Emoji',
+            'Segoe UI Symbol',
+            'Noto Color Emoji';
 
-    --radius-lg: var(--radius);
-    --radius-md: calc(var(--radius) - 2px);
-    --radius-sm: calc(var(--radius) - 4px);
+        --radius-sm: 0.5rem;
+        --radius-md: 0.75rem;
+        --radius-lg: 1rem;
+        --radius-xl: 1.25rem;
+        --radius-2xl: 1.5rem;
+        --radius-3xl: 1.75rem;
+    
+        --radius-input: 0.75rem;
+        --radius-card: 1.5rem;
+        --radius-sidebar: 1.75rem;
+    
+        --color-forest: #294c3b;
+        --color-sage: #a9bfa8;
+        --color-lime: #dde8b9;
+        --color-cream: #f3f2ea;
+        --color-ivory: #fcfcf8;
+        --color-charcoal: #202923;
+        --color-muted-green: #69796e;
+    
+        --color-success: #166534;
+        --color-warning: #92400e;
+        --color-error: #b91c1c;
+        --color-info: #1d4ed8;
 
     --color-background: var(--background);
     --color-foreground: var(--foreground);
@@ -62,39 +87,53 @@
 }
 
 :root {
-    --background: oklch(1 0 0);
-    --foreground: oklch(0.145 0 0);
-    --card: oklch(1 0 0);
-    --card-foreground: oklch(0.145 0 0);
-    --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.145 0 0);
-    --primary: oklch(0.205 0 0);
-    --primary-foreground: oklch(0.985 0 0);
-    --secondary: oklch(0.97 0 0);
-    --secondary-foreground: oklch(0.205 0 0);
-    --muted: oklch(0.97 0 0);
-    --muted-foreground: oklch(0.556 0 0);
-    --accent: oklch(0.97 0 0);
-    --accent-foreground: oklch(0.205 0 0);
-    --destructive: oklch(0.577 0.245 27.325);
-    --destructive-foreground: oklch(0.577 0.245 27.325);
-    --border: oklch(0.922 0 0);
-    --input: oklch(0.922 0 0);
-    --ring: oklch(0.87 0 0);
-    --chart-1: oklch(0.646 0.222 41.116);
-    --chart-2: oklch(0.6 0.118 184.704);
-    --chart-3: oklch(0.398 0.07 227.392);
-    --chart-4: oklch(0.828 0.189 84.429);
-    --chart-5: oklch(0.769 0.188 70.08);
-    --radius: 0.625rem;
-    --sidebar: oklch(0.985 0 0);
-    --sidebar-foreground: oklch(0.145 0 0);
-    --sidebar-primary: oklch(0.205 0 0);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.97 0 0);
-    --sidebar-accent-foreground: oklch(0.205 0 0);
-    --sidebar-border: oklch(0.922 0 0);
-    --sidebar-ring: oklch(0.87 0 0);
+    --background: #f3f2ea;
+    --foreground: #202923;
+
+    --card: #fcfcf8;
+    --card-foreground: #202923;
+
+    --popover: #fcfcf8;
+    --popover-foreground: #202923;
+
+    --primary: #294c3b;
+    --primary-foreground: #fcfcf8;
+
+    --secondary: #a9bfa8;
+    --secondary-foreground: #202923;
+
+    --muted: #e8ebe2;
+    --muted-foreground: #69796e;
+
+    --accent: #dde8b9;
+    --accent-foreground: #294c3b;
+
+    --destructive: #b91c1c;
+    --destructive-foreground: #fcfcf8;
+
+    --border: #d8ded3;
+    --input: #8a998c;
+    --ring: #294c3b;
+
+    --chart-1: #294c3b;
+    --chart-2: #a9bfa8;
+    --chart-3: #dde8b9;
+    --chart-4: #69796e;
+    --chart-5: #8fa879;
+
+    --radius: 0.75rem;
+
+    --sidebar: #fcfcf8;
+    --sidebar-foreground: #202923;
+
+    --sidebar-primary: #294c3b;
+    --sidebar-primary-foreground: #fcfcf8;
+
+    --sidebar-accent: #dde8b9;
+    --sidebar-accent-foreground: #294c3b;
+
+    --sidebar-border: #d8ded3;
+    --sidebar-ring: #294c3b;
 }
 
 .dark {
@@ -137,7 +176,27 @@
         @apply border-border outline-ring/50;
     }
 
+    html {
+        scroll-behavior: smooth;
+    }
+
     body {
-        @apply bg-background text-foreground;
+        @apply bg-background text-foreground font-sans antialiased;
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--ring);
+        outline-offset: 3px;
+    }
+
+    ::selection {
+        background-color: var(--accent);
+        color: var(--accent-foreground);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
     }
 }
