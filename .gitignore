@@ -32,3 +32,6 @@
 
 # Preserve directory placeholders
 !.gitignore
+
+# IDE and editor configuration
+/.vscode/
