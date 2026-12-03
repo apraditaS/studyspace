@@ -1,4 +1,3 @@
-
 # StudySpace - Project Status
 
 ## Project Information
@@ -12,16 +11,16 @@
 
 ## Development Environment
 
-| Tool | Version |
-|------|---------|
-| Git | 2.45.1 |
-| PHP | 8.5.1 |
-| Composer | 2.9.3 |
-| Laravel Installer | 5.33.0 |
-| Node.js | 26.13.1 |
-| npm | 11.20.0 |
-| Local Environment | Laragon |
-| Code Editor | Visual Studio Code |
+| Tool              | Version            |
+| ----------------- | ------------------ |
+| Git               | 2.45.1             |
+| PHP               | 8.5.1              |
+| Composer          | 2.9.3              |
+| Laravel Installer | 5.33.0             |
+| Node.js           | 26.13.1            |
+| npm               | 11.20.0            |
+| Local Environment | Laragon            |
+| Code Editor       | Visual Studio Code |
 
 ## Technical Decisions
 
@@ -43,8 +42,6 @@
 - Data Ownership: User-based authorization
 - Overdue Status: Dynamically calculated
 
-
-
 ## Development Roadmap
 
 - [x] Environment and GitHub setup
@@ -59,7 +56,6 @@
 - [ ] Testing and security
 - [ ] Documentation
 - [ ] Deployment and maintenance
-
 
 ## MVP Features
 
@@ -95,7 +91,6 @@ Testing:
 - Development tools verified through PowerShell.
 - Application testing not started.
 - GitHub push verification pending.
-
 
 ### Milestone - System Architecture and Database Design
 
@@ -137,7 +132,6 @@ Next:
 - Define reusable UI components.
 - Prepare landing page and dashboard designs.
 
-
 ### Milestone - UI/UX Design
 
 Completed:
@@ -176,8 +170,6 @@ Next:
 - Set up authentication.
 - Verify the development server.
 
-
-
 ### December 3, 2026 - Application Setup and Authentication Testing
 
 #### Completed
@@ -199,11 +191,11 @@ Next:
 
 #### Issues and Resolutions
 
-| Issue | Resolution |
-|---|---|
-| phpMyAdmin compatibility warnings | Used the MySQL CLI as an alternative |
-| SQLite driver unavailable | Enabled PDO SQLite in the PHP configuration |
-| Generated files detected by Git | Reviewed and updated Git ignore rules |
+| Issue                             | Resolution                                  |
+| --------------------------------- | ------------------------------------------- |
+| phpMyAdmin compatibility warnings | Used the MySQL CLI as an alternative        |
+| SQLite driver unavailable         | Enabled PDO SQLite in the PHP configuration |
+| Generated files detected by Git   | Reviewed and updated Git ignore rules       |
 
 #### Technical Decisions
 
@@ -260,7 +252,18 @@ Next:
 - Preserved compatibility with existing authentication forms.
 - Passed frontend validation and automated testing.
 
-Next: Input, Label, and Textarea components.
+### Reusable Form Components
+
+- Customized the existing Input component.
+- Standardized input height, border radius, and spacing.
+- Updated the Radix-based Label component.
+- Created a reusable Textarea component.
+- Improved validation error message styling.
+- Added accessible focus and error states.
+- Preserved compatibility with existing authentication forms.
+- Passed frontend validation and automated backend testing.
+
+Next: Card and Bento Card components.
 
 ## Next Milestone
 
