@@ -33,8 +33,8 @@ void createInertiaApp({
         );
     },
     progress: {
-    color: '#294C3B',
-},
+        color: '#294C3B',
+    },
 });
 
 // This will set light / dark mode on load...

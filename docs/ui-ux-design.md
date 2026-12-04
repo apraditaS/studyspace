@@ -1,4 +1,3 @@
-
 # StudySpace - UI/UX Design
 
 ## 1. Design Overview

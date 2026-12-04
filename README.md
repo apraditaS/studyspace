@@ -1,4 +1,3 @@
-
 # StudySpace
 
 > Your space. Your pace.
@@ -16,23 +15,22 @@ Currently in the planning and design phase.
 - Implement secure and maintainable application architecture.
 - Develop a professional portfolio project.
 
-
 ## Technology Stack
 
-| Technology | Version |
-|---|---|
-| PHP | 8.5.1 |
-| Laravel | 13.45.0 |
-| React | 19.3.1 |
-| Inertia.js | 3.11.0 (React adapter) |
-| TypeScript | 5.x |
-| Tailwind CSS | 4.3.5 |
-| Vite Plus | 1.8.0 |
-| MySQL | 8.0.30 |
-| Authentication | Laravel Fortify |
-| Testing | Pest |
-| Icons | Lucide React |
-| Notifications | Sonner |
+| Technology     | Version                |
+| -------------- | ---------------------- |
+| PHP            | 8.5.1                  |
+| Laravel        | 13.45.0                |
+| React          | 19.3.1                 |
+| Inertia.js     | 3.11.0 (React adapter) |
+| TypeScript     | 5.x                    |
+| Tailwind CSS   | 4.3.5                  |
+| Vite Plus      | 1.8.0                  |
+| MySQL          | 8.0.30                 |
+| Authentication | Laravel Fortify        |
+| Testing        | Pest                   |
+| Icons          | Lucide React           |
+| Notifications  | Sonner                 |
 
 ## Installation
 
@@ -132,7 +130,6 @@ npm run check
 Ensure the PHP `pdo_sqlite` extension is enabled
 before running automated tests.
 
-
 ## Planned Features
 
 ### Phase 1 - Minimum Viable Product
@@ -177,7 +174,6 @@ before running automated tests.
 - [ ] External calendar integration
 - [ ] Progressive Web App
 
-
 ## Architecture
 
 StudySpace follows a modern monolithic architecture using Laravel, React, and Inertia.js within a single application.
@@ -186,15 +182,14 @@ The application uses session-based authentication, user-based resource ownership
 
 ## System Documentation
 
-| Document | Description |
-|----------|-------------|
-| [System Requirements](docs/requirements.md) | Functional and non-functional requirements |
-| [System Architecture](docs/architecture.md) | Application architecture and technical design |
-| [Database Design](docs/database-design.md) | ERD, data dictionary, and database relationships |
-| [Project Status](PROJECT_STATUS.md) | Development progress and milestone tracking |
-| [Design System](docs/design-system.md) | Visual identity, design tokens, and UI components |
-| [UI/UX Design](docs/ui-ux-design.md) | Page layouts and user experience guidelines |
-
+| Document                                    | Description                                       |
+| ------------------------------------------- | ------------------------------------------------- |
+| [System Requirements](docs/requirements.md) | Functional and non-functional requirements        |
+| [System Architecture](docs/architecture.md) | Application architecture and technical design     |
+| [Database Design](docs/database-design.md)  | ERD, data dictionary, and database relationships  |
+| [Project Status](PROJECT_STATUS.md)         | Development progress and milestone tracking       |
+| [Design System](docs/design-system.md)      | Visual identity, design tokens, and UI components |
+| [UI/UX Design](docs/ui-ux-design.md)        | Page layouts and user experience guidelines       |
 
 ## Installation
 

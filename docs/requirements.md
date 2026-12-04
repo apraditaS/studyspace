@@ -1,4 +1,3 @@
-
 # StudySpace - System Requirements
 
 ## 1. Project Overview
@@ -34,37 +33,37 @@ An administrator role is outside the MVP scope.
 
 ## 5. Functional Requirements
 
-| ID | Module | Requirement |
-|----|--------|-------------|
-| FR-01 | Landing Page | View application information |
-| FR-02 | Authentication | Register, login, and logout |
-| FR-03 | Dashboard | View academic summaries |
-| FR-04 | Courses | Create courses |
-| FR-05 | Courses | View courses |
-| FR-06 | Courses | Update courses |
-| FR-07 | Courses | Delete courses |
-| FR-08 | Tasks | Create tasks |
-| FR-09 | Tasks | View tasks |
-| FR-10 | Tasks | Update tasks |
-| FR-11 | Tasks | Delete tasks |
-| FR-12 | Tasks | Update task status |
-| FR-13 | Tasks | Manage task priorities and deadlines |
-| FR-14 | Academic Overview | View task completion statistics |
-| FR-15 | Profile | Update personal information |
-| FR-16 | Profile | Change password |
+| ID    | Module            | Requirement                          |
+| ----- | ----------------- | ------------------------------------ |
+| FR-01 | Landing Page      | View application information         |
+| FR-02 | Authentication    | Register, login, and logout          |
+| FR-03 | Dashboard         | View academic summaries              |
+| FR-04 | Courses           | Create courses                       |
+| FR-05 | Courses           | View courses                         |
+| FR-06 | Courses           | Update courses                       |
+| FR-07 | Courses           | Delete courses                       |
+| FR-08 | Tasks             | Create tasks                         |
+| FR-09 | Tasks             | View tasks                           |
+| FR-10 | Tasks             | Update tasks                         |
+| FR-11 | Tasks             | Delete tasks                         |
+| FR-12 | Tasks             | Update task status                   |
+| FR-13 | Tasks             | Manage task priorities and deadlines |
+| FR-14 | Academic Overview | View task completion statistics      |
+| FR-15 | Profile           | Update personal information          |
+| FR-16 | Profile           | Change password                      |
 
 ## 6. Non-Functional Requirements
 
-| ID | Category | Requirement |
-|----|----------|-------------|
-| NFR-01 | Security | Implement authentication and authorization |
-| NFR-02 | Privacy | Restrict access to user-owned data |
-| NFR-03 | Usability | Provide an intuitive user interface |
-| NFR-04 | Responsiveness | Support desktop, tablet, and mobile devices |
-| NFR-05 | Maintainability | Follow Laravel conventions and clean code principles |
-| NFR-06 | Performance | Use efficient database queries |
-| NFR-07 | Accessibility | Support readable text and keyboard navigation |
-| NFR-08 | Reliability | Provide validation, error handling, and automated tests |
+| ID     | Category        | Requirement                                             |
+| ------ | --------------- | ------------------------------------------------------- |
+| NFR-01 | Security        | Implement authentication and authorization              |
+| NFR-02 | Privacy         | Restrict access to user-owned data                      |
+| NFR-03 | Usability       | Provide an intuitive user interface                     |
+| NFR-04 | Responsiveness  | Support desktop, tablet, and mobile devices             |
+| NFR-05 | Maintainability | Follow Laravel conventions and clean code principles    |
+| NFR-06 | Performance     | Use efficient database queries                          |
+| NFR-07 | Accessibility   | Support readable text and keyboard navigation           |
+| NFR-08 | Reliability     | Provide validation, error handling, and automated tests |
 
 ## 7. Business Rules
 

@@ -1,4 +1,3 @@
-
 # StudySpace - Database Design
 
 ## 1. Database Overview
@@ -65,58 +64,58 @@ erDiagram
 
 Stores registered user accounts.
 
-| Column | Data Type | Nullable | Constraint |
-|--------|-----------|----------|------------|
-| id | BIGINT UNSIGNED | No | Primary Key |
-| name | VARCHAR(255) | No | |
-| email | VARCHAR(255) | No | Unique |
-| email_verified_at | TIMESTAMP | Yes | |
-| password | VARCHAR(255) | No | |
-| remember_token | VARCHAR(100) | Yes | |
-| created_at | TIMESTAMP | Yes | |
-| updated_at | TIMESTAMP | Yes | |
+| Column            | Data Type       | Nullable | Constraint  |
+| ----------------- | --------------- | -------- | ----------- |
+| id                | BIGINT UNSIGNED | No       | Primary Key |
+| name              | VARCHAR(255)    | No       |             |
+| email             | VARCHAR(255)    | No       | Unique      |
+| email_verified_at | TIMESTAMP       | Yes      |             |
+| password          | VARCHAR(255)    | No       |             |
+| remember_token    | VARCHAR(100)    | Yes      |             |
+| created_at        | TIMESTAMP       | Yes      |             |
+| updated_at        | TIMESTAMP       | Yes      |             |
 
 ### 3.2 Courses
 
 Stores user-owned academic courses.
 
-| Column | Data Type | Nullable | Constraint |
-|--------|-----------|----------|------------|
-| id | BIGINT UNSIGNED | No | Primary Key |
-| user_id | BIGINT UNSIGNED | No | Foreign Key |
-| name | VARCHAR(150) | No | |
-| code | VARCHAR(30) | Yes | |
-| lecturer | VARCHAR(150) | Yes | |
-| semester | TINYINT UNSIGNED | Yes | |
-| color | VARCHAR(7) | No | Default: #6366F1 |
-| created_at | TIMESTAMP | Yes | |
-| updated_at | TIMESTAMP | Yes | |
+| Column     | Data Type        | Nullable | Constraint       |
+| ---------- | ---------------- | -------- | ---------------- |
+| id         | BIGINT UNSIGNED  | No       | Primary Key      |
+| user_id    | BIGINT UNSIGNED  | No       | Foreign Key      |
+| name       | VARCHAR(150)     | No       |                  |
+| code       | VARCHAR(30)      | Yes      |                  |
+| lecturer   | VARCHAR(150)     | Yes      |                  |
+| semester   | TINYINT UNSIGNED | Yes      |                  |
+| color      | VARCHAR(7)       | No       | Default: #6366F1 |
+| created_at | TIMESTAMP        | Yes      |                  |
+| updated_at | TIMESTAMP        | Yes      |                  |
 
 ### 3.3 Tasks
 
 Stores academic and personal tasks.
 
-| Column | Data Type | Nullable | Constraint |
-|--------|-----------|----------|------------|
-| id | BIGINT UNSIGNED | No | Primary Key |
-| user_id | BIGINT UNSIGNED | No | Foreign Key |
-| course_id | BIGINT UNSIGNED | Yes | Foreign Key |
-| title | VARCHAR(255) | No | |
-| description | TEXT | Yes | |
-| due_date | DATETIME | Yes | |
-| priority | VARCHAR(20) | No | Default: medium |
-| status | VARCHAR(20) | No | Default: todo |
-| completed_at | DATETIME | Yes | |
-| created_at | TIMESTAMP | Yes | |
-| updated_at | TIMESTAMP | Yes | |
+| Column       | Data Type       | Nullable | Constraint      |
+| ------------ | --------------- | -------- | --------------- |
+| id           | BIGINT UNSIGNED | No       | Primary Key     |
+| user_id      | BIGINT UNSIGNED | No       | Foreign Key     |
+| course_id    | BIGINT UNSIGNED | Yes      | Foreign Key     |
+| title        | VARCHAR(255)    | No       |                 |
+| description  | TEXT            | Yes      |                 |
+| due_date     | DATETIME        | Yes      |                 |
+| priority     | VARCHAR(20)     | No       | Default: medium |
+| status       | VARCHAR(20)     | No       | Default: todo   |
+| completed_at | DATETIME        | Yes      |                 |
+| created_at   | TIMESTAMP       | Yes      |                 |
+| updated_at   | TIMESTAMP       | Yes      |                 |
 
 ## 4. Relationships
 
-| Parent | Child | Relationship |
-|--------|-------|--------------|
-| User | Course | One-to-Many |
-| User | Task | One-to-Many |
-| Course | Task | Optional One-to-Many |
+| Parent | Child  | Relationship         |
+| ------ | ------ | -------------------- |
+| User   | Course | One-to-Many          |
+| User   | Task   | One-to-Many          |
+| Course | Task   | Optional One-to-Many |
 
 Each task may belong to zero or one course.
 
@@ -139,31 +138,31 @@ Each task may belong to zero or one course.
 
 ## 6. Foreign Key Constraints
 
-| Table | Foreign Key | References | On Delete |
-|-------|-------------|------------|-----------|
-| courses | user_id | users.id | CASCADE |
-| tasks | user_id | users.id | CASCADE |
-| tasks | course_id | courses.id | SET NULL |
+| Table   | Foreign Key | References | On Delete |
+| ------- | ----------- | ---------- | --------- |
+| courses | user_id     | users.id   | CASCADE   |
+| tasks   | user_id     | users.id   | CASCADE   |
+| tasks   | course_id   | courses.id | SET NULL  |
 
 Deleting a course must not delete its associated tasks.
 
 ## 7. Task Status
 
-| Value | Display Label |
-|-------|---------------|
-| todo | To Do |
-| in_progress | In Progress |
-| completed | Completed |
+| Value       | Display Label |
+| ----------- | ------------- |
+| todo        | To Do         |
+| in_progress | In Progress   |
+| completed   | Completed     |
 
 Default status: todo.
 
 ## 8. Task Priority
 
-| Value | Display Label |
-|-------|---------------|
-| low | Low |
-| medium | Medium |
-| high | High |
+| Value  | Display Label |
+| ------ | ------------- |
+| low    | Low           |
+| medium | Medium        |
+| high   | High          |
 
 Default priority: medium.
 

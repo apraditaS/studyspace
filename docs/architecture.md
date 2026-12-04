@@ -1,4 +1,3 @@
-
 # StudySpace - System Architecture
 
 ## 1. Architecture Overview
@@ -9,18 +8,18 @@ The frontend and backend are maintained within a single application and a single
 
 ## 2. Technology Stack
 
-| Technology | Responsibility |
-|------------|----------------|
-| Laravel | Backend framework |
-| React | User interface |
-| Inertia.js | Server-client integration |
-| Tailwind CSS | User interface styling |
-| MySQL | Relational database |
-| Eloquent ORM | Database interaction |
-| Vite | Frontend asset bundling |
-| Git | Version control |
-| GitHub | Remote repository |
-| Laragon | Local development environment |
+| Technology   | Responsibility                |
+| ------------ | ----------------------------- |
+| Laravel      | Backend framework             |
+| React        | User interface                |
+| Inertia.js   | Server-client integration     |
+| Tailwind CSS | User interface styling        |
+| MySQL        | Relational database           |
+| Eloquent ORM | Database interaction          |
+| Vite         | Frontend asset bundling       |
+| Git          | Version control               |
+| GitHub       | Remote repository             |
+| Laragon      | Local development environment |
 
 ## 3. System Architecture Diagram
 
@@ -184,16 +183,16 @@ Unit tests will cover isolated business logic when appropriate.
 
 ## 12. Architecture Decisions
 
-| Decision | Selected Approach |
-|----------|-------------------|
-| Application architecture | Modern monolith |
-| Frontend | React |
-| Backend | Laravel |
-| Integration | Inertia.js |
-| Authentication | Session-based |
-| Database | MySQL |
-| Repository strategy | Single repository |
-| API strategy | Separate API only when required |
+| Decision                 | Selected Approach               |
+| ------------------------ | ------------------------------- |
+| Application architecture | Modern monolith                 |
+| Frontend                 | React                           |
+| Backend                  | Laravel                         |
+| Integration              | Inertia.js                      |
+| Authentication           | Session-based                   |
+| Database                 | MySQL                           |
+| Repository strategy      | Single repository               |
+| API strategy             | Separate API only when required |
 
 ## 13. Future Scalability
 

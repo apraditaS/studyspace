@@ -35,3 +35,4 @@
 
 # IDE and editor configuration
 /.vscode/
+/public/fonts-manifest.dev.json

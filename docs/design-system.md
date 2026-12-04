@@ -1,4 +1,3 @@
-
 # StudySpace - Design System
 
 ## 1. Visual Identity
@@ -11,23 +10,23 @@
 
 ## 2. Color Palette
 
-| Token | Color | Hex |
-|-------|-------|-----|
-| Primary | Forest Green | #294C3B |
-| Secondary | Sage Green | #A9BFA8 |
-| Accent | Soft Lime | #DDE8B9 |
-| Background | Warm Cream | #F3F2EA |
-| Surface | Ivory White | #FCFCF8 |
+| Token      | Color         | Hex     |
+| ---------- | ------------- | ------- |
+| Primary    | Forest Green  | #294C3B |
+| Secondary  | Sage Green    | #A9BFA8 |
+| Accent     | Soft Lime     | #DDE8B9 |
+| Background | Warm Cream    | #F3F2EA |
+| Surface    | Ivory White   | #FCFCF8 |
 | Foreground | Deep Charcoal | #202923 |
-| Muted | Muted Green | #69796E |
+| Muted      | Muted Green   | #69796E |
 
 ## 3. Semantic Colors
 
-| State | Hex |
-|-------|-----|
-| Success | #166534 |
-| Warning | #92400E |
-| Error | #B91C1C |
+| State       | Hex     |
+| ----------- | ------- |
+| Success     | #166534 |
+| Warning     | #92400E |
+| Error       | #B91C1C |
 | Information | #1D4ED8 |
 
 Semantic colors must be paired with readable
@@ -37,16 +36,16 @@ labels or icons and accessible backgrounds.
 
 Font Family: Manrope
 
-| Element | Size | Weight |
-|---------|------|--------|
-| Hero Heading | 56px | 800 |
-| Page Heading | 32px | 700 |
-| Section Heading | 24px | 700 |
-| Card Heading | 18px | 600 |
-| Body | 14-16px | 400 |
-| Caption | 12px | 400 |
-| Button | 14px | 600 |
-| Statistics | 32-48px | 800 |
+| Element         | Size    | Weight |
+| --------------- | ------- | ------ |
+| Hero Heading    | 56px    | 800    |
+| Page Heading    | 32px    | 700    |
+| Section Heading | 24px    | 700    |
+| Card Heading    | 18px    | 600    |
+| Body            | 14-16px | 400    |
+| Caption         | 12px    | 400    |
+| Button          | 14px    | 600    |
+| Statistics      | 32-48px | 800    |
 
 Typography must adapt to smaller screens.
 
@@ -65,16 +64,16 @@ Use a consistent 4px-based spacing scale:
 
 ## 6. Border Radius
 
-| Component | Radius |
-|-----------|--------|
-| Dashboard Cards | 24px |
-| Floating Sidebar | 28px |
-| Standard Cards | 20px |
-| Form Inputs | 12px |
-| Buttons | 12px |
-| Pill Buttons | 9999px |
-| Badges | 9999px |
-| Dialogs | 24px |
+| Component        | Radius |
+| ---------------- | ------ |
+| Dashboard Cards  | 24px   |
+| Floating Sidebar | 28px   |
+| Standard Cards   | 20px   |
+| Form Inputs      | 12px   |
+| Buttons          | 12px   |
+| Pill Buttons     | 9999px |
+| Badges           | 9999px |
+| Dialogs          | 24px   |
 
 ## 7. Layout Principles
 

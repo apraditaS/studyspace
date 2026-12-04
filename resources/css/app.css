@@ -9,38 +9,33 @@
 
 @theme inline {
     --font-sans:
-        'Manrope Variable',
-            ui-sans-serif,
-            system-ui,
-            sans-serif,
-            'Apple Color Emoji',
-            'Segoe UI Emoji',
-            'Segoe UI Symbol',
-            'Noto Color Emoji';
+        'Manrope Variable', ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
 
-        --radius-sm: 0.5rem;
-        --radius-md: 0.75rem;
-        --radius-lg: 1rem;
-        --radius-xl: 1.25rem;
-        --radius-2xl: 1.5rem;
-        --radius-3xl: 1.75rem;
-    
-        --radius-input: 0.75rem;
-        --radius-card: 1.5rem;
-        --radius-sidebar: 1.75rem;
-    
-        --color-forest: #294c3b;
-        --color-sage: #a9bfa8;
-        --color-lime: #dde8b9;
-        --color-cream: #f3f2ea;
-        --color-ivory: #fcfcf8;
-        --color-charcoal: #202923;
-        --color-muted-green: #69796e;
-    
-        --color-success: #166534;
-        --color-warning: #92400e;
-        --color-error: #b91c1c;
-        --color-info: #1d4ed8;
+    --radius-sm: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.25rem;
+    --radius-2xl: 1.5rem;
+    --radius-3xl: 1.75rem;
+
+    --radius-input: 0.75rem;
+    --radius-card: 1.5rem;
+    --radius-sidebar: 1.75rem;
+
+    --color-forest: #294c3b;
+    --color-sage: #a9bfa8;
+    --color-lime: #dde8b9;
+    --color-cream: #f3f2ea;
+    --color-ivory: #fcfcf8;
+    --color-charcoal: #202923;
+    --color-muted-green: #69796e;
+
+    --color-success: #166534;
+    --color-warning: #92400e;
+    --color-error: #b91c1c;
+    --color-info: #1d4ed8;
 
     --color-background: var(--background);
     --color-foreground: var(--foreground);
@@ -181,7 +176,7 @@
     }
 
     body {
-        @apply bg-background text-foreground font-sans antialiased;
+        @apply bg-background font-sans text-foreground antialiased;
     }
 
     :focus-visible {
