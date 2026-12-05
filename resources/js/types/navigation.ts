@@ -12,3 +12,9 @@ export type NavItem = {
     icon?: LucideIcon | null;
     isActive?: boolean;
 };
+
+export type SidebarNavItem = Omit<NavItem, 'href'> & {
+    href?: NavItem['href'];
+    disabled?: boolean;
+    matchPrefix?: string;
+};

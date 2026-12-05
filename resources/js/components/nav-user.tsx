@@ -1,5 +1,6 @@
 import { usePage } from '@inertiajs/react';
 import { ChevronsUpDown } from 'lucide-react';
+
 import {
     DropdownMenu,
     DropdownMenuContent,
@@ -31,23 +32,31 @@ export function NavUser() {
                     <DropdownMenuTrigger asChild>
                         <SidebarMenuButton
                             size="lg"
-                            className="group text-sidebar-accent-foreground data-[state=open]:bg-sidebar-accent"
+                            tooltip="My account"
+                            aria-label="My account"
+                            className="gap-3 rounded-input text-sidebar-foreground hover:bg-sidebar-foreground/10 hover:text-sidebar-foreground data-[state=open]:bg-sidebar-foreground/10 data-[state=open]:hover:bg-sidebar-foreground/10 data-[state=open]:hover:text-sidebar-foreground"
                             data-test="sidebar-menu-button"
                         >
-                            <UserInfo user={auth.user} />
-                            <ChevronsUpDown className="ml-auto size-4" />
+                            <UserInfo user={auth.user} variant="sidebar" />
+
+                            <ChevronsUpDown
+                                className="ml-auto size-4 shrink-0 opacity-70 group-data-[collapsible=icon]:hidden"
+                                aria-hidden="true"
+                            />
                         </SidebarMenuButton>
                     </DropdownMenuTrigger>
+
                     <DropdownMenuContent
-                        className="w-(--radix-dropdown-menu-trigger-width) min-w-56 rounded-lg"
+                        className="min-w-56 rounded-2xl"
                         align="end"
                         side={
                             isMobile
-                                ? 'bottom'
+                                ? 'top'
                                 : state === 'collapsed'
-                                  ? 'left'
-                                  : 'bottom'
+                                  ? 'right'
+                                  : 'top'
                         }
+                        sideOffset={8}
                     >
                         <UserMenuContent user={auth.user} />
                     </DropdownMenuContent>
