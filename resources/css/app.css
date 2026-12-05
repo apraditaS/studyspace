@@ -118,17 +118,17 @@
 
     --radius: 0.75rem;
 
-    --sidebar: #fcfcf8;
-    --sidebar-foreground: #202923;
+    --sidebar: #294c3b;
+    --sidebar-foreground: #fcfcf8;
 
-    --sidebar-primary: #294c3b;
-    --sidebar-primary-foreground: #fcfcf8;
+    --sidebar-primary: #dde8b9;
+    --sidebar-primary-foreground: #294c3b;
 
     --sidebar-accent: #dde8b9;
     --sidebar-accent-foreground: #294c3b;
 
-    --sidebar-border: #d8ded3;
-    --sidebar-ring: #294c3b;
+    --sidebar-border: #52735c;
+    --sidebar-ring: #a9bfa8;
 }
 
 .dark {

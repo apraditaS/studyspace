@@ -352,7 +352,21 @@ Milestone: Reusable UI Components completed.
 - Verified responsive rendering and existing settings pages.
 - Reused existing dependencies without adding new packages.
 
-Next: Floating Sidebar implementation.
+### December 5, 2026 - Floating Sidebar
+
+- Customized the existing sidebar design tokens.
+- Applied the Forest Green sidebar theme.
+- Enabled the existing floating sidebar variant.
+- Implemented 28px sidebar corner radius.
+- Standardized floating sidebar outer spacing.
+- Adjusted collapsed sidebar layout dimensions.
+- Added a sidebar-specific AppLogo variant.
+- Preserved desktop collapse and mobile drawer behavior.
+- Preserved keyboard shortcuts and sidebar state persistence.
+- Verified responsive rendering and existing navigation.
+- Reused existing dependencies without adding new packages.
+
+Next: Navigation System.
 
 ## Next Milestone
 
