@@ -338,7 +338,21 @@ Status: Resolved.
 
 Milestone: Reusable UI Components completed.
 
-Next: Layout Foundations.
+### App Shell and Content Layout Foundation
+
+- Customized the existing application shell.
+- Applied StudySpace background and foreground design tokens.
+- Improved mobile viewport handling.
+- Refined the flexible application content layout.
+- Implemented a reusable PageContainer component.
+- Added default, narrow, and full-width container variants.
+- Standardized responsive page padding and spacing.
+- Preserved existing Inertia persistent layouts.
+- Preserved sidebar state and navigation behavior.
+- Verified responsive rendering and existing settings pages.
+- Reused existing dependencies without adding new packages.
+
+Next: Floating Sidebar implementation.
 
 ## Next Milestone
 
