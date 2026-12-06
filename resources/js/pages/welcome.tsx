@@ -1,5 +1,6 @@
 import { Head } from '@inertiajs/react';
 
+import LandingHero from '@/components/landing/landing-hero';
 import LandingNavbar from '@/components/landing/landing-navbar';
 
 export default function Welcome() {
@@ -17,30 +18,7 @@ export default function Welcome() {
                 <LandingNavbar />
 
                 <main className="mx-auto flex w-full max-w-7xl flex-col gap-20 px-4 py-16 sm:px-6 lg:px-8">
-                    {/* Temporary Hero */}
-                    <section
-                        aria-labelledby="hero-heading"
-                        className="flex flex-col items-center gap-5 py-16 text-center"
-                    >
-                        <p className="text-xs font-semibold tracking-widest text-muted-foreground uppercase">
-                            Designed for students
-                        </p>
-
-                        <h1
-                            id="hero-heading"
-                            className="max-w-3xl text-4xl leading-tight font-extrabold tracking-tight sm:text-5xl lg:text-6xl"
-                        >
-                            Make space for your best work.
-                        </h1>
-
-                        <p className="max-w-xl text-base leading-relaxed text-muted-foreground">
-                            Your space. Your pace.
-                        </p>
-
-                        <p className="text-xs text-muted-foreground">
-                            StudySpace is currently in development.
-                        </p>
-                    </section>
+                    <LandingHero />
 
                     {/* Temporary Features Section */}
                     <section
