@@ -1,4 +1,3 @@
-
 import {
     BookOpen,
     CheckCircle,
@@ -272,9 +271,7 @@ export default function ProductPreview() {
 
                         {/* Upcoming Tasks */}
                         <BentoCard padding="compact">
-                            <p className="text-sm font-bold">
-                                Upcoming tasks
-                            </p>
+                            <p className="text-sm font-bold">Upcoming tasks</p>
 
                             <ul className="space-y-3">
                                 {[
@@ -303,8 +300,8 @@ export default function ProductPreview() {
                 id="product-preview-caption"
                 className="px-4 text-center text-xs leading-relaxed text-muted-foreground"
             >
-                Illustrative workspace preview. Sample data
-                and planned academic features.
+                Illustrative workspace preview. Sample data and planned academic
+                features.
             </figcaption>
         </figure>
     );
