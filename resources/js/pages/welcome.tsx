@@ -1,6 +1,6 @@
-
 import { Head } from '@inertiajs/react';
 
+import LandingFeatures from '@/components/landing/landing-features';
 import LandingHero from '@/components/landing/landing-hero';
 import LandingNavbar from '@/components/landing/landing-navbar';
 import ProductPreview from '@/components/landing/product-preview';
@@ -16,10 +16,7 @@ export default function Welcome() {
                 />
             </Head>
 
-            <div
-                id="top"
-                className="min-h-svh bg-background text-foreground"
-            >
+            <div id="top" className="min-h-svh bg-background text-foreground">
                 <LandingNavbar />
 
                 <main className="mx-auto flex w-full max-w-7xl flex-col gap-20 px-4 py-16 sm:px-6 lg:px-8">
@@ -29,24 +26,7 @@ export default function Welcome() {
                         <ProductPreview />
                     </div>
 
-                    {/* Temporary Features Section */}
-                    <section
-                        id="features"
-                        aria-labelledby="features-heading"
-                        className="scroll-mt-8 rounded-card border border-border bg-card p-8"
-                    >
-                        <h2
-                            id="features-heading"
-                            className="text-2xl font-bold"
-                        >
-                            Features
-                        </h2>
-
-                        <p className="mt-3 text-sm text-muted-foreground">
-                            Explore the academic tools planned
-                            for StudySpace.
-                        </p>
-                    </section>
+                    <LandingFeatures />
 
                     {/* Temporary How It Works Section */}
                     <section
@@ -54,16 +34,12 @@ export default function Welcome() {
                         aria-labelledby="steps-heading"
                         className="scroll-mt-8 rounded-card border border-border bg-card p-8"
                     >
-                        <h2
-                            id="steps-heading"
-                            className="text-2xl font-bold"
-                        >
+                        <h2 id="steps-heading" className="text-2xl font-bold">
                             How it works
                         </h2>
 
                         <p className="mt-3 text-sm text-muted-foreground">
-                            A personal workspace for your
-                            academic journey.
+                            A personal workspace for your academic journey.
                         </p>
                     </section>
                 </main>
