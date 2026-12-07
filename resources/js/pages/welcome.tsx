@@ -1,8 +1,11 @@
 import { Head } from '@inertiajs/react';
 
+import LandingCTA from '@/components/landing/landing-cta';
 import LandingFeatures from '@/components/landing/landing-features';
+import LandingFooter from '@/components/landing/landing-footer';
 import LandingHero from '@/components/landing/landing-hero';
 import LandingNavbar from '@/components/landing/landing-navbar';
+import LandingSteps from '@/components/landing/landing-steps';
 import ProductPreview from '@/components/landing/product-preview';
 
 export default function Welcome() {
@@ -28,25 +31,12 @@ export default function Welcome() {
 
                     <LandingFeatures />
 
-                    {/* Temporary How It Works Section */}
-                    <section
-                        id="how-it-works"
-                        aria-labelledby="steps-heading"
-                        className="scroll-mt-8 rounded-card border border-border bg-card p-8"
-                    >
-                        <h2 id="steps-heading" className="text-2xl font-bold">
-                            How it works
-                        </h2>
+                    <LandingSteps />
 
-                        <p className="mt-3 text-sm text-muted-foreground">
-                            A personal workspace for your academic journey.
-                        </p>
-                    </section>
+                    <LandingCTA />
                 </main>
 
-                <footer className="border-t border-border px-4 py-8 text-center text-xs text-muted-foreground">
-                    &copy; {new Date().getFullYear()} StudySpace.
-                </footer>
+                <LandingFooter />
             </div>
         </>
     );
