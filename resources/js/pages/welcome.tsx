@@ -20,9 +20,20 @@ export default function Welcome() {
             </Head>
 
             <div id="top" className="min-h-svh bg-background text-foreground">
+                <a
+                    href="#main-content"
+                    className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-input focus:bg-primary focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-primary-foreground"
+                >
+                    Skip to main content
+                </a>
+
                 <LandingNavbar />
 
-                <main className="mx-auto flex w-full max-w-7xl flex-col gap-20 px-4 py-16 sm:px-6 lg:px-8">
+                <main
+                    id="main-content"
+                    tabIndex={-1}
+                    className="mx-auto flex w-full max-w-7xl flex-col gap-20 px-4 py-16 sm:px-6 lg:px-8"
+                >
                     <div className="flex min-w-0 flex-col gap-4">
                         <LandingHero />
 

@@ -18,7 +18,7 @@
 | Background | Warm Cream    | #F3F2EA |
 | Surface    | Ivory White   | #FCFCF8 |
 | Foreground | Deep Charcoal | #202923 |
-| Muted      | Muted Green   | #69796E |
+| Muted      | Muted Green   | #5C6D61 |
 
 ## 3. Semantic Colors
 
