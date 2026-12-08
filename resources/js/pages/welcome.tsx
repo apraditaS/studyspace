@@ -11,13 +11,7 @@ import ProductPreview from '@/components/landing/product-preview';
 export default function Welcome() {
     return (
         <>
-            <Head title="Your space. Your pace.">
-                <meta
-                    head-key="description"
-                    name="description"
-                    content="StudySpace is a personal academic workspace designed to help students organize their courses, manage tasks, and track academic progress."
-                />
-            </Head>
+            <Head title="Your Personal Academic Workspace" />
 
             <div id="top" className="min-h-svh bg-background text-foreground">
                 <a

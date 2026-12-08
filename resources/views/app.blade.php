@@ -3,13 +3,19 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description"
-            content="StudySpace is your personal academic workspace to organize courses, manage assignments, and build better study habits.">
-        
-        <meta name="application-name" content="StudySpace">
+        <meta name="description" content="Organize your courses, manage assignments, and track your academic progress with StudySpace. Your space. Your pace.">
+
         <meta name="apple-mobile-web-app-title" content="StudySpace">
         
         <meta name="theme-color" content="#F3F2EA">
+        @if (request()->routeIs('home'))
+            <meta property="og:type" content="website">
+            <meta property="og:site_name" content="StudySpace">
+            <meta property="og:title" content="Your Personal Academic Workspace - StudySpace">
+            <meta property="og:description"
+                content="Organize your courses, manage assignments, and track your academic progress with StudySpace. Your space. Your pace.">
+            <meta property="og:locale" content="en_US">
+        @endif
 
         {{-- Inline script to detect system dark mode preference and apply it immediately --}}
         <script>
@@ -44,7 +50,10 @@
         @viteReactRefresh
         @vite(['resources/css/app.css', 'resources/js/app.tsx', "resources/js/pages/{$page['component']}.tsx"])
         <x-inertia::head>
-        <title>{{ config('app.name', 'StudySpace') }}</title>
+            <title>{{ request()->routeIs('home')
+                ? 'Your Personal Academic Workspace - ' . config('app.name', 'StudySpace')
+                : config('app.name', 'StudySpace') }}
+            </title>
         </x-inertia::head>
     </head>
     <body class="font-sans antialiased">
