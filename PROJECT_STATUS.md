@@ -516,21 +516,33 @@ Completed:
 
 ### December 8, 2026 - Landing Page Performance Investigation
 
-- Disabled Laravel Boost browser logging locally during performance audits.
-- Observed a TBT reduction from 1730 ms to 630 ms.
+- Completed mobile and desktop Lighthouse baseline audits.
+- Disabled Laravel Boost browser logging locally during performance testing.
 - Analyzed JavaScript usage with Chrome Coverage.
-- Evaluated lazy loading for application layouts.
+- Investigated application layout code splitting.
 - Reverted the lazy layout experiment after an observed performance regression.
-- Recorded a post-rollback median mobile Lighthouse score of 52.
 - Removed unused Instrument Sans font configuration.
 - Retained Manrope Variable as the primary application font.
 - Added no new dependencies.
 
 Performance results:
-- Before font cleanup: 52 (median).
-- After font cleanup: [actual median score].
 
-Next: Review remaining performance bottlenecks.
+- Initial mobile performance: 50.
+- Initial desktop performance: 95.
+- Mobile performance after rollback: 52 (median).
+- Mobile performance after font cleanup: 51 (median).
+- Initial accessibility: 100.
+- Initial best practices: 100.
+- Initial SEO: 100.
+
+Known technical debt:
+
+- Mobile main-thread workload remains high.
+- Shared JavaScript bundles require further optimization.
+- Lighthouse mobile scores vary significantly between runs.
+- Further performance optimization is deferred until the pre-deployment audit.
+
+Next: SEO and Metadata Optimization.
 
 ## Next Milestone
 
